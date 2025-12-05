@@ -1,0 +1,7 @@
+12/5/2025 7:46:11 AM: Borrowed item 1: The Great Gatsby
+12/5/2025 7:46:18 AM: Returned item 1: The Great Gatsby
+12/5/2025 7:50:48 AM: Item 1 borrowed by hernan
+12/5/2025 7:51:03 AM: Item 1 returned by hernan
+12/5/2025 8:14:34 AM: Added new item: Lumay
+12/5/2025 8:14:55 AM: Item 4 borrowed by Hernan
+12/5/2025 8:15:07 AM: Item 4 returned by Hernan

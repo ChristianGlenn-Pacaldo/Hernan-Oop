@@ -1,0 +1,14 @@
+C:\Users\Prapra\licami-oop\bin\Debug\net9.0\licami-oop.exe
+C:\Users\Prapra\licami-oop\bin\Debug\net9.0\licami-oop.deps.json
+C:\Users\Prapra\licami-oop\bin\Debug\net9.0\licami-oop.runtimeconfig.json
+C:\Users\Prapra\licami-oop\bin\Debug\net9.0\licami-oop.dll
+C:\Users\Prapra\licami-oop\bin\Debug\net9.0\licami-oop.pdb
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.AssemblyInfoInputs.cache
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.AssemblyInfo.cs
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.csproj.CoreCompileInputs.cache
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.dll
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\refint\licami-oop.dll
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.pdb
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\licami-oop.genruntimeconfig.cache
+C:\Users\Prapra\licami-oop\obj\Debug\net9.0\ref\licami-oop.dll
